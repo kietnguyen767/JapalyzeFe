@@ -34,3 +34,45 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+japalyze/
+├── app/                     # Next.js App Router
+│   ├── layout.tsx           # Layout chính
+│   ├── page.tsx             # Landing page
+│   ├── learn/               # Module học tập
+│   │   ├── page.tsx         # Dashboard học
+│   │   ├── [lessonId]/      # Bài học theo ID
+│   │   │   ├── page.tsx     # Chi tiết bài học
+│   │   │   └── flashcards/  # Flashcard auto-gen
+│   ├── roleplay/            # Hội thoại AI role-play
+│   │   └── page.tsx
+│   ├── community/           # Cộng đồng học
+│   │   └── page.tsx
+│   ├── profile/             # Hồ sơ & tiến độ
+│   │   └── page.tsx
+│   └── api/                 # API routes (Next.js)
+│       ├── ai/              # AI xử lý câu/flashcard
+│       │   ├── analyze.ts   # Phân tích ngữ pháp/ngữ cảnh
+│       │   └── roleplay.ts  # Role-play hội thoại AI
+│       ├── auth/            # Xác thực (NextAuth/Supabase)
+│       └── flashcards.ts    # CRUD flashcard
+│
+├── components/              # Component tái sử dụng
+│   ├── ui/                  # Nút, card, modal...
+│   ├── flashcard.tsx
+│   ├── lessonCard.tsx
+│   ├── navbar.tsx
+│   └── roleplayChat.tsx
+│
+├── lib/                     # Helper & config
+│   ├── ai.ts                # Hàm gọi API OpenAI
+│   ├── db.ts                # Kết nối database
+│   └── utils.ts             # Hàm tiện ích
+│
+├── prisma/                  # Schema DB (nếu dùng Prisma)
+│   └── schema.prisma
+│
+├── public/                  # Asset tĩnh (ảnh, icon, JLPT logo)
+├── styles/                  # Tailwind hoặc CSS modules
+├── .env                     # API keys, DB url
+├── package.json
+└── README.md
